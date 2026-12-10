@@ -72,7 +72,7 @@ Mixedbread is a Berlin-based AI search and retrieval platform. It provides embed
 
 Everything profiled for Mixedbread is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mixedbread-ai/](https://apis.io/providers/mixedbread-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (14)
+### APIs (21)
 
 - [Mixedbread Admin API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-admin-api/) — The admin API from Mixedbread — 1 operation(s) for admin.
 - [Mixedbread API Keys API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-api-keys-api/) — The api_keys API from Mixedbread — 4 operation(s) for api_keys.
@@ -88,6 +88,13 @@ Everything profiled for Mixedbread is published on APIs.io rather than in this r
 - [Mixedbread Reranking API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-reranking-api/) — The Reranking API from Mixedbread — 1 operation(s) for reranking.
 - [Mixedbread Schemas API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-schemas-api/) — The schemas API from Mixedbread — 1 operation(s) for schemas.
 - [Mixedbread Stores API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-stores-api/) — The stores API from Mixedbread — 17 operation(s) for stores.
+- [Mixedbread Buckets API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-buckets-api/) — The buckets API from Mixedbread, for buckets.
+- [Mixedbread Events API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-events-api/) — The events API from Mixedbread, for events.
+- [Mixedbread Integrations API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-integrations-api/) — The integrations API from Mixedbread, for integrations.
+- [Mixedbread Mxbai Omni API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-mxbai-omni-api/) — The Mxbai Omni API from Mixedbread, for mxbai omni.
+- [Mixedbread Responses API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-responses-api/) — The responses API from Mixedbread, for responses.
+- [Mixedbread Trace Destinations API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-trace-destinations-api/) — The trace_destinations API from Mixedbread, for trace_destinations.
+- [Mixedbread Chat Completions API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-chat-completions-api/) — The Chat Completions API from Mixedbread, for chat completions.
 
 ### Published properties
 
@@ -103,7 +110,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Mixedbread Ai Agentic Access](https://apis.io/agentic-access/mixedbread-ai/mixedbread-ai-agentic-access/)
+- [Mixedbread Agentic Access](https://apis.io/agentic-access/mixedbread-ai/mixedbread-ai-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -164,6 +171,12 @@ Postman and Open Collection request collections.
 - [Mixedbread Schemas API](https://apis.io/collections/mixedbread-ai/open-mixedbread-schemas-api/)
 - …and 15 more published on APIs.io
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Mixedbread Mixedbread Embeddings Api Api Certification Overlay](https://apis.io/overlays/mixedbread-ai/mixedbread-ai-mixedbread-embeddings-api-api-certification-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -175,26 +188,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mixedbread Ai Authentication](https://apis.io/security/mixedbread-ai/mixedbread-ai-authentication/)
-- [Mixedbread Ai Domain Security](https://apis.io/security/mixedbread-ai/mixedbread-ai-domain-security/)
+- [Mixedbread Authentication](https://apis.io/security/mixedbread-ai/mixedbread-ai-authentication/)
+- [Mixedbread Domain Security](https://apis.io/security/mixedbread-ai/mixedbread-ai-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Mixedbread Ai Plans Pricing](https://apis.io/plans/mixedbread-ai/mixedbread-ai-plans-pricing/)
+- [Mixedbread Plans Pricing](https://apis.io/plans/mixedbread-ai/mixedbread-ai-plans-pricing/)
+- [Mixedbread Price Estimates](https://apis.io/plans/mixedbread-ai/mixedbread-ai-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Mixedbread Ai Rate Limits](https://apis.io/rate-limits/mixedbread-ai/mixedbread-ai-rate-limits/)
+- [Mixedbread Rate Limits](https://apis.io/rate-limits/mixedbread-ai/mixedbread-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Mixedbread Ai Finops](https://apis.io/finops/mixedbread-ai/mixedbread-ai-finops/)
+- [Mixedbread Finops](https://apis.io/finops/mixedbread-ai/mixedbread-ai-finops/)
 
 ## Where to find this API
 
@@ -202,23 +216,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.mixedbread.com/)
 - [Documentation](https://www.mixedbread.com/docs)
+- [Getting started](https://www.mixedbread.com/docs/quickstart)
+- [API reference](https://www.mixedbread.com/api-reference/endpoints/stores/events/list-store-events)
 - [Pricing](https://www.mixedbread.com/pricing)
+- [Changelog](https://www.mixedbread.com/docs/changelog)
 - [Blog](https://www.mixedbread.com/blog)
+- [Terms of service](https://www.mixedbread.com/pages/terms)
+- [Privacy policy](https://www.mixedbread.com/pages/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 53.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 59.5 |
+| Discoverability | 75.0 |
+| Contract quality | 67.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 63.1 |
-| Access clarity | 63.2 |
+| Access clarity | 51.1 |
 
-**Agent readiness 51.2** — agent-ready (gated down from agent-native)
+**Agent readiness 53.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -229,12 +248,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -243,8 +262,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.5** — AI & Biometrics
+**Regulatory alignment 10.0** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mixedbread-ai/](https://apis.io/providers/mixedbread-ai/).
 
