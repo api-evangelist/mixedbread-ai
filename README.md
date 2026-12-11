@@ -72,29 +72,28 @@ Mixedbread is a Berlin-based AI search and retrieval platform. It provides embed
 
 Everything profiled for Mixedbread is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mixedbread-ai/](https://apis.io/providers/mixedbread-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (21)
+### APIs (20)
 
+- [Mixedbread Main API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-main-api/) — The primary Mixedbread REST API providing embeddings, rerankers, stores, and more.
 - [Mixedbread Admin API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-admin-api/) — The admin API from Mixedbread — 1 operation(s) for admin.
 - [Mixedbread API Keys API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-api-keys-api/) — The api_keys API from Mixedbread — 4 operation(s) for api_keys.
-- [Mixedbread Billing API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-billing-api/) — The billing API from Mixedbread — 4 operation(s) for billing.
-- [Mixedbread Completions API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-completions-api/) — The completions API from Mixedbread — 1 operation(s) for completions.
 - [Mixedbread Data Sources API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-data-sources-api/) — The data_sources API from Mixedbread — 6 operation(s) for data_sources.
-- [Mixedbread Deprecated Vector Stores API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-deprecated-vector-stores-api/) — The deprecated_vector_stores API from Mixedbread — 10 operation(s) for deprecated_vector_stores.
 - [Mixedbread Embeddings API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-embeddings-api/) — The Embeddings API from Mixedbread — 1 operation(s) for embeddings.
 - [Mixedbread Extractions API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-extractions-api/) — The extractions API from Mixedbread — 6 operation(s) for extractions.
 - [Mixedbread Files API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-files-api/) — The files API from Mixedbread — 7 operation(s) for files.
-- [Mixedbread Embeddings API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-mixedbread-embeddings-api-api/) — The Mixedbread Embeddings API API from Mixedbread — 1 operation(s) for mixedbread embeddings api.
 - [Mixedbread Parsing API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-parsing-api/) — The parsing API from Mixedbread — 2 operation(s) for parsing.
 - [Mixedbread Reranking API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-reranking-api/) — The Reranking API from Mixedbread — 1 operation(s) for reranking.
 - [Mixedbread Schemas API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-schemas-api/) — The schemas API from Mixedbread — 1 operation(s) for schemas.
-- [Mixedbread Stores API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-stores-api/) — The stores API from Mixedbread — 17 operation(s) for stores.
 - [Mixedbread Buckets API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-buckets-api/) — The buckets API from Mixedbread, for buckets.
 - [Mixedbread Events API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-events-api/) — The events API from Mixedbread, for events.
 - [Mixedbread Integrations API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-integrations-api/) — The integrations API from Mixedbread, for integrations.
 - [Mixedbread Mxbai Omni API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-mxbai-omni-api/) — The Mxbai Omni API from Mixedbread, for mxbai omni.
 - [Mixedbread Responses API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-responses-api/) — The responses API from Mixedbread, for responses.
 - [Mixedbread Trace Destinations API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-trace-destinations-api/) — The trace_destinations API from Mixedbread, for trace_destinations.
+- [Mixedbread Billing API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-billing-api/) — The Billing API from Mixedbread, for billing.
 - [Mixedbread Chat Completions API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-chat-completions-api/) — The Chat Completions API from Mixedbread, for chat completions.
+- [Mixedbread Deprecated Vector Stores API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-deprecated-vector-stores-api/) — The deprecated_vector_stores API from Mixedbread, for deprecated_vector_stores.
+- [Mixedbread Stores API](https://apis.io/apis/mixedbread-ai/mixedbread-ai-stores-api/) — The Stores API from Mixedbread, for stores.
 
 ### Published properties
 
@@ -112,13 +111,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Mixedbread Agentic Access](https://apis.io/agentic-access/mixedbread-ai/mixedbread-ai-agentic-access/)
 
-#### JSON Schema (3)
+#### JSON Schema (32)
 
 The data models the API reads and writes.
 
-- [Mixedbread Embedding](https://apis.io/schemas/mixedbread-ai/mixedbread-embedding/)
-- [Mixedbread Rerank](https://apis.io/schemas/mixedbread-ai/mixedbread-rerank/)
-- [Mixedbread Store](https://apis.io/schemas/mixedbread-ai/mixedbread-store/)
+- [Bucket](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-bucket/)
+- [BucketCreateParams](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-bucket-create-params/)
+- [BucketListResponse](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-bucket-list-response/)
+- [BucketRotateCredentialsParams](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-bucket-rotate-credentials-params/)
+- [ChatCompletion](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-chat-completion/)
+- [ChatCompletionDeleted](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-chat-completion-deleted/)
+- [ChatCompletionList](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-chat-completion-list/)
+- [CompletionCreateParams](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-completion-create-params/)
+- [CompletionMessageList](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-completion-message-list/)
+- [CompletionTranscriptCloseParams](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-completion-transcript-close-params/)
+- [EventHistogramParams](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-event-histogram-params/)
+- [EventListResponse](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-event-list-response/)
+- [EventMetricsResponse](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-event-metrics-response/)
+- [GranolaFolderSelectionUpdateParams](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-granola-folder-selection-update-params/)
+- [GranolaManualConnectBody](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-granola-manual-connect-body/)
+- [InfoResponse](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-info-response/)
+- [NotionManualConnectBody](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-notion-manual-connect-body/)
+- [OAuthClientBody](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-oauth-client-body/)
+- [Response](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-response/)
+- [ResponseCreateParams](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-response-create-params/)
+- [ResponseDeleted](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-response-deleted/)
+- [ResponseItemList](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-response-item-list/)
+- [SalesforceManualConnectBody](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-salesforce-manual-connect-body/)
+- [SlackManualConnectBody](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-slack-manual-connect-body/)
+- [TraceDestination](https://apis.io/schemas/mixedbread-ai/mixedbread-ai-trace-destination/)
+- …and 7 more published on APIs.io
 
 #### JSON-LD (1)
 
